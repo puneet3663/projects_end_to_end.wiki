@@ -3,3 +3,17 @@
 ---
 
 <img width="509" alt="image" src="https://github.com/user-attachments/assets/97707575-16cc-405d-bbf3-826069efd546" />
+
+**Primary Index (PI) in TD is used primarily for data distribution**
+
+**Secondary Index (SI) is used to improve query performance when queries frequently filter or join**
+
+
+Primary Index -------------> Partition by
+---
+PI distributes data on AMPs. 
+Partition by distributes data on nodes
+
+Seconday Index ------------> Delta caching and Materialized view
+---
+<img width="293" alt="image" src="https://github.com/user-attachments/assets/5eadc7a5-dde0-4db2-82f5-d9a6ccb5c438" />
