@@ -21,6 +21,7 @@ Seconday Index ------------> Delta caching and Materialized view
 Join Index ----------> Broadcast Joins & Materialized view
 ---
 <img width="385" alt="image" src="https://github.com/user-attachments/assets/f547a354-110a-47d9-9ec8-c95a0923d696" />
+
 ---
 <img width="433" alt="image" src="https://github.com/user-attachments/assets/14d8e253-ecb5-4f27-90f0-5c689950715f" />
 
