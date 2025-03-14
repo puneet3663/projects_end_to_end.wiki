@@ -25,10 +25,11 @@ Join Index ----------> Broadcast Joins & Materialized view
 ---
 <img width="433" alt="image" src="https://github.com/user-attachments/assets/14d8e253-ecb5-4f27-90f0-5c689950715f" />
 
-Teradata Indexes ≠ Databricks Indexes → Use partitioning, bucketing, caching.
+✅ Teradata Indexes ≠ Databricks Indexes → Use partitioning, bucketing, caching.
 ✅ Primary Index → Partitioning + Z-Ordering <br>
 ✅ Secondary Index → Bloom Filters + Materialized Views <br>
 ✅ Join Index → Delta Cache + Broadcast Joins <br>
 ✅ Hash Index → Bucketing <br>
 ✅ PPI → Delta Partitioning <br>
+
 
