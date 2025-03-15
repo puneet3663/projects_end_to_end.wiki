@@ -21,53 +21,53 @@ Before starting the migration, ensure you have the following:
 2. Planning the Migration
 ---
 2.1 Identify Dependencies
-List all databases, schemas, tables, views, stored procedures, and functions in Teradata.
+List all databases, schemas, tables, views, stored procedures, and functions in Teradata.<br>
 Identify unsupported features in Amazon Redshift (e.g., secondary indexes, triggers, etc.).
-Analyze data types and storage format differences.
+Analyze data types and storage format differences.<br>
 2.2 Network Connectivity
-Ensure AWS Direct Connect or VPN is set up if your Teradata database is on-premises.
-If Teradata is in AWS, ensure that your VPC security groups allow connectivity.
+Ensure AWS Direct Connect or VPN is set up if your Teradata database is on-premises.<br>
+If Teradata is in AWS, ensure that your VPC security groups allow connectivity.<br>
 
-3. Convert Schema Using AWS Schema Conversion Tool (SCT)
+Convert Schema Using AWS Schema Conversion Tool (SCT)<br>
 ---
 Download & Install AWS Schema Conversion Tool (SCT).
 
 Connect to Teradata:
 
-Open SCT → Click File → New Project.
-Enter Teradata Database details.
-Validate the connection.
-Connect to Amazon Redshift:
+Open SCT → Click File → New Project.<br>
+Enter Teradata Database details.<br>
+Validate the connection.<br>
+Connect to Amazon Redshift:<br>
 
-Click Add Target Database → Select Amazon Redshift.
-Provide Cluster Endpoint, Database Name, and Credentials.
-Convert the Schema:
+Click Add Target Database → Select Amazon Redshift.<br>
+Provide Cluster Endpoint, Database Name, and Credentials.<br>
+Convert the Schema:<br>
 
-Click on Schema Conversion.
-SCT will analyze Teradata schema and suggest changes.
-Manually review and fix any unsupported objects.
-Apply Converted Schema to Redshift:
+Click on Schema Conversion.<br>
+SCT will analyze Teradata schema and suggest changes.<br>
+Manually review and fix any unsupported objects.<br>
+Apply Converted Schema to Redshift:<br>
 
-Click Apply to Database.
-Verify that tables, columns, constraints, and indexes have been created.
+Click Apply to Database.<br>
+Verify that tables, columns, constraints, and indexes have been created.<br>
 
-4. Set Up AWS DMS for Data Migration
+4. Set Up AWS DMS for Data Migration<br>
 ---
-4.1 Create AWS DMS Replication Instance
-Go to AWS DMS Console → Click Create Replication Instance.
-Choose instance class based on data volume.
-Ensure it has access to Teradata source and Redshift target.
-Select VPC, Subnet Group, and Security Group.
-Click Create.
-4.2 Create AWS DMS Endpoints
+4.1 Create AWS DMS Replication Instance<br>
+Go to AWS DMS Console → Click Create Replication Instance.<br>
+Choose instance class based on data volume.<br>
+Ensure it has access to Teradata source and Redshift target.<br>
+Select VPC, Subnet Group, and Security Group.<br>
+Click Create.<br>
+4.2 Create AWS DMS Endpoints<br>
 Source Endpoint (Teradata):
 
-Go to AWS DMS Console → Click Endpoints → Create Endpoint.
-Select Source Endpoint.
-Choose Teradata as the database engine.
-Enter hostname, port, database name, username, password.
-Click Test Endpoint → Ensure connectivity.
-Target Endpoint (Amazon Redshift):
+Go to AWS DMS Console → Click Endpoints → Create Endpoint.<br>
+Select Source Endpoint.<br>
+Choose Teradata as the database engine.<br>
+Enter hostname, port, database name, username, password.<br>
+Click Test Endpoint → Ensure connectivity.<br>
+Target Endpoint (Amazon Redshift):<br>
 
 Go to Endpoints → Create Endpoint.
 Select Target Endpoint.
