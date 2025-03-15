@@ -8,7 +8,7 @@ Identify unsupported features in Amazon Redshift (e.g., secondary indexes, trigg
 Analyze data types and storage format differences.
 
 
-1. Prerequisites
+Prerequisites
 ---
 Before starting the migration, ensure you have the following:
 
