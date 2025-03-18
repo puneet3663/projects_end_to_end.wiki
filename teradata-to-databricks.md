@@ -1,3 +1,11 @@
+PARTITION and ZORDER
+---
+
+<img width="283" alt="image" src="https://github.com/user-attachments/assets/c071c780-bf77-4c08-a5c7-549df1a31dd9" />
+
+
+
+
 Schema conversion
 ---
 <img width="551" alt="image" src="https://github.com/user-attachments/assets/6ef14522-9b40-4ec8-8db5-41f65b4b131a" />
